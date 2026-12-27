@@ -1,0 +1,1891 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.mousepad package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Warut Bunprasert <warut.b@disroot.org>, 2025
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Apps\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-12-23 00:56+0100\n"
+"PO-Revision-Date: 2013-07-03 18:24+0000\n"
+"Last-Translator: Warut Bunprasert <warut.b@disroot.org>, 2025\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce-apps/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: mousepad/mousepad-application.c:158
+msgid ""
+"Encoding to be used to open files (leave empty to open files in the encoding"
+" dialog)"
+msgstr "Kodoprezento uzota por malfermi dosierojn (lasu malplena por malfermi dosierojn en la dialogo pri kodoprezento)"
+
+#: mousepad/mousepad-application.c:159
+msgid "ENCODING"
+msgstr "KODOPREZENTO"
+
+#: mousepad/mousepad-application.c:163
+msgid "Display a list of possible encodings to open files"
+msgstr "Montri liston de eblaj kodoprezentoj por malfermi dosierojn"
+
+#: mousepad/mousepad-application.c:167
+msgid ""
+"Line number the cursor to position to (LINE > 0 from top, LINE < 0 from "
+"bottom)"
+msgstr "Numero de linio, al kiu meti la kursoron (LINIO > 0 de supre, LINIO < 0 de malsupre)"
+
+#: mousepad/mousepad-application.c:168
+msgid "LINE"
+msgstr "LINIO"
+
+#: mousepad/mousepad-application.c:172
+msgid ""
+"Column number the cursor to position to (COLUMN >= 0 from start, COLUMN < 0 "
+"from end)"
+msgstr "Numero de kolumno, al kiu meti la kursoron (KOLUMNO >= 0 de la komenco, KOLUMNO < 0 de la fino)"
+
+#: mousepad/mousepad-application.c:173
+msgid "COLUMN"
+msgstr "KOLUMNO"
+
+#: mousepad/mousepad-application.c:177
+msgid "Open the preferences dialog"
+msgstr "Malfermi la agordan dialogon"
+
+#: mousepad/mousepad-application.c:181
+msgid "Do not register with the D-BUS session message bus"
+msgstr "Ne registri ĉe la seanca mesaĝbuso de D-BUS"
+
+#: mousepad/mousepad-application.c:185
+msgid "Quit a running Mousepad primary instance"
+msgstr "Ĉesigi rulatan ĉefan instancon de Mousepad"
+
+#: mousepad/mousepad-application.c:189
+msgid "Print version information and exit"
+msgstr "Presi informojn pri versio kaj eliri"
+
+#: mousepad/mousepad-application.c:193
+msgid "[FILES...]"
+msgstr "[DOSIEROJ...]"
+
+#. this option is added separately using g_strdup_printf() for the
+#. description, to be sure
+#. * that opening modes will be excluded from the translation (experience
+#. shows that using a
+#. * translation context is not enough to ensure it)
+#: mousepad/mousepad-application.c:407
+#, c-format
+msgid "File opening mode: \"%s\", \"%s\" or \"%s\" (open tabs in a new window)"
+msgstr "Reĝimo de dosiermalfermo: \"%s\", \"%s\" aŭ \"%s\" (malfermi langetojn en nova fenestro)"
+
+#: mousepad/mousepad-application.c:410
+msgid "MODE"
+msgstr "REĜIMO"
+
+#: mousepad/mousepad-application.c:468
+msgid "The Mousepad developers. All rights reserved."
+msgstr "La programistoj de Mousepad. Ĉiuj rajtoj rezervitaj."
+
+#: mousepad/mousepad-application.c:469
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Bonvolu raporti cimojn al <%s>."
+
+#: mousepad/mousepad-application.c:1577
+#, c-format
+msgid "%s | Authors: %s | Filename: %s"
+msgstr "%s | Aŭtoroj: %s | Dosiernomo: %s"
+
+#: mousepad/mousepad-dialogs.c:69 org.xfce.mousepad.appdata.xml.in:8
+msgid "Mousepad is a simple text editor for the Xfce desktop environment"
+msgstr "Mousepad estas simpla tekstredaktilo por la fenestrilo Xfce"
+
+#: mousepad/mousepad-dialogs.c:76
+msgid "translator-credits"
+msgstr "Robin van der Vliet <info@robinvandervliet.com>"
+
+#. display an error message to the user
+#: mousepad/mousepad-dialogs.c:123
+msgid "Failed to open the documentation browser"
+msgstr "Malsukcesis malfermi la foliumilon de dokumentaro"
+
+#. build dialog
+#: mousepad/mousepad-dialogs.c:139
+msgid "Select Tab Size"
+msgstr "Elekti larĝon de tabo"
+
+#. build the dialog
+#: mousepad/mousepad-dialogs.c:231
+msgid "Go To"
+msgstr "Iri al"
+
+#. add button
+#: mousepad/mousepad-dialogs.c:239
+msgid "_Jump to"
+msgstr "_Salti al"
+
+#: mousepad/mousepad-dialogs.c:259
+msgid "_Line number:"
+msgstr "Numero de _linio:"
+
+#: mousepad/mousepad-dialogs.c:279
+msgid "C_olumn number:"
+msgstr "Numero de k_olumno:"
+
+#: mousepad/mousepad-dialogs.c:339
+msgid "Remove all entries from the documents history?"
+msgstr "Ĉu forigi ĉiujn erojn el la historio de dokumentoj?"
+
+#. setup CSD titlebar
+#: mousepad/mousepad-dialogs.c:343
+msgid "Clear Documents History"
+msgstr "Viŝi historion de dokumentoj"
+
+#: mousepad/mousepad-dialogs.c:349
+msgid ""
+"Clearing the documents history will permanently remove all currently listed "
+"entries."
+msgstr "Viŝado de la historio de dokumentoj por ĉiam forigos ĉiujn nun listigitajn erojn."
+
+#: mousepad/mousepad-dialogs.c:356
+msgid "Clea_r"
+msgstr "V_iŝi"
+
+#: mousepad/mousepad-dialogs.c:382
+msgid "Do you want to save the changes before closing?"
+msgstr "Ĉu vi volas konservi la ŝanĝojn antaŭ ol fermi?"
+
+#: mousepad/mousepad-dialogs.c:384
+msgid "The document is read-only, do you want to save it as another file?"
+msgstr "La dokumento estas nurlega; ĉu vi volas konservi ĝin kiel alian dosieron?"
+
+#. setup CSD titlebar
+#: mousepad/mousepad-dialogs.c:392 mousepad/mousepad-dialogs.c:532
+msgid "Save Changes"
+msgstr "Konservi ŝanĝojn"
+
+#: mousepad/mousepad-dialogs.c:402
+msgid "_Don't Save"
+msgstr "_Ne konservi"
+
+#: mousepad/mousepad-dialogs.c:408
+msgid ""
+"If you don't save this read-only document as another file, all the changes "
+"will be lost."
+msgstr "Se vi ne konservos ĉi tiun nurlegan dokumenton kiel alian dosieron, ĉiuj ŝanĝoj perdiĝos."
+
+#: mousepad/mousepad-dialogs.c:415
+msgid "If you don't save the document, all the changes will be lost."
+msgstr "Se vi ne konservos la dokumenton, ĉiuj ŝanĝoj perdiĝos."
+
+#: mousepad/mousepad-dialogs.c:456
+msgid ""
+"The document has been externally modified. Do you want to continue saving?"
+msgstr "La dokumento estis ekstere modifita. Ĉu vi volas daŭrigi la konservadon?"
+
+#: mousepad/mousepad-dialogs.c:457
+msgid "If you save the document, all of the external changes will be lost."
+msgstr "Se vi konservos la dokumenton, ĉiuj eksteraj ŝanĝoj perdiĝos."
+
+#: mousepad/mousepad-dialogs.c:464
+msgid ""
+"The document has been externally modified. Do you want to reload it from "
+"disk?"
+msgstr "La dokumento estis ekstere modifita. Ĉu vi volas reŝargi ĝin de la disko?"
+
+#: mousepad/mousepad-dialogs.c:469
+msgid "You have unsaved changes. If you revert the file, they will be lost."
+msgstr "Vi havas nekonservitajn ŝanĝojn. Se vi malfaros la ŝanĝojn de la dosiero, ili perdiĝos."
+
+#. setup CSD titlebar
+#: mousepad/mousepad-dialogs.c:487
+msgid "Externally Modified"
+msgstr "Ekstere modifita"
+
+#: mousepad/mousepad-dialogs.c:528
+msgid "Do you want to save your changes before reloading?"
+msgstr "Ĉu vi volas konservi viajn ŝanĝojn antaŭ ol reŝargi?"
+
+#: mousepad/mousepad-dialogs.c:538
+msgid "If you revert the file, all unsaved changes will be lost."
+msgstr "Se vi malfaros la ŝanĝojn de la dosiero, ĉiuj nekonservitaj ŝanĝoj perdiĝos."
+
+#: mousepad/mousepad-dialogs.c:576
+#, c-format
+msgid ""
+"The file seems to be encoded in %s, but you have chosen %s encoding. Do you "
+"confirm this choice?"
+msgstr "La dosiero ŝajnas esti kodita per %s, sed vi elektis la kodoprezenton %s. Ĉu vi konfirmas ĉi tiun elekton?"
+
+#: mousepad/mousepad-dialogs.c:586
+msgid "If not, the guessed encoding will be used."
+msgstr "Se ne, la divenita kodoprezento estos uzata."
+
+#: mousepad/mousepad-dialogs.c:641
+msgid ""
+"It seems that the previous session did not end normally. Do you want to "
+"restore the available data?"
+msgstr "Ŝajnas, ke la antaŭa seanco ne finiĝis normale. Ĉu vi volas restaŭri la disponeblajn datumojn?"
+
+#: mousepad/mousepad-dialogs.c:660
+msgid "If not, all this data will be lost."
+msgstr "Se ne, ĉiuj ĉi datumoj perdiĝos."
+
+#: mousepad/mousepad-dialogs.c:863
+msgid "Please select a file"
+msgstr "Bonvolu elekti dosieron"
+
+#: mousepad/mousepad-dialogs.c:906
+msgid "Failed to prepare the temporary file for encoding tests"
+msgstr "Malsukcesis prepari la dumtempan dosieron por testoj de kodoprezento"
+
+#: mousepad/mousepad-dialogs.c:969 mousepad/mousepad-dialogs.c:1042
+msgid "Open encoding dialog"
+msgstr "Malfermi dialogon pri kodoprezento"
+
+#: mousepad/mousepad-dialogs.c:971
+msgid "Go back to shorten list"
+msgstr "Reveni al la mallongigita listo"
+
+#. combo box label
+#: mousepad/mousepad-dialogs.c:1035
+msgid "_Encoding:"
+msgstr "_Kodoprezento:"
+
+#: mousepad/mousepad-dialogs.c:1070
+msgid "Current"
+msgstr "Nuna"
+
+#: mousepad/mousepad-dialogs.c:1088
+msgid "Show all encodings"
+msgstr "Montri ĉiujn kodoprezentojn"
+
+#: mousepad/mousepad-dialogs.c:1126
+msgid "Text Files"
+msgstr "Tekstodosieroj"
+
+#: mousepad/mousepad-dialogs.c:1132
+msgid "All Files"
+msgstr "Ĉiuj dosieroj"
+
+#. create the dialog
+#: mousepad/mousepad-dialogs.c:1151
+msgid "Save As"
+msgstr "Konservi kiel"
+
+#. create new file chooser dialog
+#: mousepad/mousepad-dialogs.c:1226
+msgid "Open File"
+msgstr "Malfermi dosieron"
+
+#. add button
+#: mousepad/mousepad-dialogs.c:1234
+msgid "_Open"
+msgstr "_Malfermi"
+
+#. create new font chooser dialog
+#: mousepad/mousepad-dialogs.c:1288
+msgid "Choose Mousepad Font"
+msgstr "Elekti tiparon de Mousepad"
+
+#. error dialog messages
+#: mousepad/mousepad-dialogs.h:28
+msgid "Failed to open the document"
+msgstr "Malsukcesis malfermi la dokumenton"
+
+#: mousepad/mousepad-dialogs.h:29
+msgid "Failed to save the document"
+msgstr "Malsukcesis konservi la dokumenton"
+
+#: mousepad/mousepad-dialogs.h:30
+msgid "Unsupported character set"
+msgstr "Nesubtenata signaro"
+
+#. button labels
+#: mousepad/mousepad-dialogs.h:33
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: mousepad/mousepad-dialogs.h:34
+msgid "_OK"
+msgstr "_Bone"
+
+#: mousepad/mousepad-dialogs.h:35 mousepad/resources/gtk/menus-common.ui:54
+msgid "_Save"
+msgstr "_Konservi"
+
+#: mousepad/mousepad-dialogs.h:36
+msgid "Save _As"
+msgstr "Konservi _kiel"
+
+#: mousepad/mousepad-dialogs.h:37
+msgid "Re_vert"
+msgstr "Malfa_ri"
+
+#: mousepad/mousepad-dialogs.h:38 mousepad/resources/gtk/menus-common.ui:72
+msgid "Re_load"
+msgstr "_Reŝargi"
+
+#. pack button, add signal and tooltip
+#: mousepad/mousepad-document.c:605
+msgid "Close this tab"
+msgstr "Fermi ĉi tiun langeton"
+
+#. create an unique untitled document name
+#: mousepad/mousepad-document.c:635
+msgid "Untitled"
+msgstr "Sentitola"
+
+#: mousepad/mousepad-encoding-dialog.c:168
+msgid "Other:"
+msgstr "Alia:"
+
+#: mousepad/mousepad-encoding-dialog.c:193
+msgid "Checking encodings..."
+msgstr "Kontrolado de kodoprezentoj..."
+
+#: mousepad/mousepad-encoding-dialog.c:297
+#, c-format
+msgid "%s (%s, failed)"
+msgstr "%s (%s, malsukcesis)"
+
+#: mousepad/mousepad-encoding-dialog.c:299
+#: mousepad/mousepad-encoding-dialog.c:353
+#, c-format
+msgid "%s (%s, partial)"
+msgstr "%s (%s, parta)"
+
+#: mousepad/mousepad-encoding-dialog.c:427
+msgid "Other (partial):"
+msgstr "Alia (parta):"
+
+#: mousepad/mousepad-encoding-dialog.c:438
+msgid "Other valid encodings were found, please choose below."
+msgstr "Aliaj validaj kodoprezentoj estis trovitaj, bonvolu elekti sube."
+
+#: mousepad/mousepad-encoding-dialog.c:440
+msgid "Other partially valid encodings were found, please choose below."
+msgstr "Aliaj parte validaj kodoprezentoj estis trovitaj, bonvolu elekti sube."
+
+#: mousepad/mousepad-encoding-dialog.c:476
+msgid "No other valid encoding was found."
+msgstr "Neniu alia valida kodoprezento estis trovita."
+
+#. dialog title
+#: mousepad/mousepad-encoding-dialog.c:683
+#, c-format
+msgid "The document is %s valid."
+msgstr "La dokumento estas valida laŭ %s."
+
+#: mousepad/mousepad-encoding-dialog.c:684
+#, c-format
+msgid "The document is not %s valid."
+msgstr "La dokumento ne estas valida laŭ %s."
+
+#. west european
+#: mousepad/mousepad-encoding.c:38
+msgid "Celtic"
+msgstr "Kelta"
+
+#: mousepad/mousepad-encoding.c:39 mousepad/mousepad-encoding.c:40
+msgid "Greek"
+msgstr "Greka"
+
+#: mousepad/mousepad-encoding.c:41
+msgid "Nordic"
+msgstr "Nordia"
+
+#: mousepad/mousepad-encoding.c:42
+msgid "South European"
+msgstr "Sudeŭropa"
+
+#: mousepad/mousepad-encoding.c:43 mousepad/mousepad-encoding.c:44
+#: mousepad/mousepad-encoding.c:45 mousepad/mousepad-encoding.c:46
+msgid "Western"
+msgstr "Okcidenta"
+
+#. east european
+#: mousepad/mousepad-encoding.c:49 mousepad/mousepad-encoding.c:50
+#: mousepad/mousepad-encoding.c:51
+msgid "Baltic"
+msgstr "Balta"
+
+#: mousepad/mousepad-encoding.c:52 mousepad/mousepad-encoding.c:53
+#: mousepad/mousepad-encoding.c:54
+msgid "Central European"
+msgstr "Mezeŭropa"
+
+#: mousepad/mousepad-encoding.c:55 mousepad/mousepad-encoding.c:56
+#: mousepad/mousepad-encoding.c:57 mousepad/mousepad-encoding.c:58
+#: mousepad/mousepad-encoding.c:59
+msgid "Cyrillic"
+msgstr "Cirila"
+
+#: mousepad/mousepad-encoding.c:60
+msgid "Cyrillic/Russian"
+msgstr "Cirila/rusa"
+
+#: mousepad/mousepad-encoding.c:61
+msgid "Cyrillic/Ukrainian"
+msgstr "Cirila/ukraina"
+
+#: mousepad/mousepad-encoding.c:62
+msgid "Romanian"
+msgstr "Rumana"
+
+#. middle eastern
+#: mousepad/mousepad-encoding.c:65 mousepad/mousepad-encoding.c:66
+#: mousepad/mousepad-encoding.c:67
+msgid "Arabic"
+msgstr "Araba"
+
+#: mousepad/mousepad-encoding.c:68 mousepad/mousepad-encoding.c:69
+#: mousepad/mousepad-encoding.c:70
+msgid "Hebrew"
+msgstr "Hebrea"
+
+#: mousepad/mousepad-encoding.c:71
+msgid "Hebrew Visual"
+msgstr "Hebrea vida"
+
+#. asian
+#: mousepad/mousepad-encoding.c:74
+msgid "Armenian"
+msgstr "Armena"
+
+#: mousepad/mousepad-encoding.c:75
+msgid "Georgian"
+msgstr "Kartvela"
+
+#: mousepad/mousepad-encoding.c:76
+msgid "Thai"
+msgstr "Taja"
+
+#: mousepad/mousepad-encoding.c:77 mousepad/mousepad-encoding.c:78
+#: mousepad/mousepad-encoding.c:79
+msgid "Turkish"
+msgstr "Turka"
+
+#: mousepad/mousepad-encoding.c:80 mousepad/mousepad-encoding.c:81
+#: mousepad/mousepad-encoding.c:82
+msgid "Vietnamese"
+msgstr "Vjetnama"
+
+#. unicode
+#: mousepad/mousepad-encoding.c:85 mousepad/mousepad-encoding.c:86
+#: mousepad/mousepad-encoding.c:87 mousepad/mousepad-encoding.c:88
+#: mousepad/mousepad-encoding.c:89 mousepad/mousepad-encoding.c:90
+#: mousepad/mousepad-encoding.c:91 mousepad/mousepad-encoding.c:92
+msgid "Unicode"
+msgstr "Unikodo"
+
+#. east asian
+#: mousepad/mousepad-encoding.c:95 mousepad/mousepad-encoding.c:96
+#: mousepad/mousepad-encoding.c:97 mousepad/mousepad-encoding.c:98
+msgid "Chinese Simplified"
+msgstr "Ĉina simpligita"
+
+#: mousepad/mousepad-encoding.c:99 mousepad/mousepad-encoding.c:100
+#: mousepad/mousepad-encoding.c:101
+msgid "Chinese Traditional"
+msgstr "Ĉina tradicia"
+
+#: mousepad/mousepad-encoding.c:102 mousepad/mousepad-encoding.c:103
+#: mousepad/mousepad-encoding.c:104
+msgid "Japanese"
+msgstr "Japana"
+
+#: mousepad/mousepad-encoding.c:105 mousepad/mousepad-encoding.c:106
+#: mousepad/mousepad-encoding.c:107 mousepad/mousepad-encoding.c:108
+msgid "Korean"
+msgstr "Korea"
+
+#. button labels
+#: mousepad/mousepad-encoding.h:23
+msgid "Default"
+msgstr "Defaŭlta"
+
+#: mousepad/mousepad-encoding.h:24
+msgid "System"
+msgstr "Sistemo"
+
+#: mousepad/mousepad-encoding.h:25
+msgid "History"
+msgstr "Historio"
+
+#: mousepad/mousepad-file.c:1013
+msgid "Invalid byte sequence in conversion input"
+msgstr "Nevalida bajta sinsekvo en konverta enigo"
+
+#: mousepad/mousepad-history.c:353
+msgid "Failed to clear the recent history"
+msgstr "Malsukcesis viŝi la lastatempan historion"
+
+#: mousepad/mousepad-history.c:1351
+msgid "No clipboard data"
+msgstr "Neniuj datumoj en la tondujo"
+
+#. setup the window properties
+#: mousepad/mousepad-prefs-dialog.c:642 org.xfce.mousepad.desktop.in:18
+msgid "Mousepad Preferences"
+msgstr "Agordoj de Mousepad"
+
+#. set a custom tab label
+#: mousepad/mousepad-print.c:120
+msgid "Document Settings"
+msgstr "Agordoj de dokumento"
+
+#: mousepad/mousepad-print.c:568
+msgid "Appearance"
+msgstr "Aspekto"
+
+#: mousepad/mousepad-print.c:582
+msgid "Print page _headers"
+msgstr "Presi paĝo_kapojn"
+
+#: mousepad/mousepad-print.c:589
+msgid "Print _line numbers"
+msgstr "Presi numerojn de _linioj"
+
+#: mousepad/mousepad-print.c:606
+msgid "Numbering interval:"
+msgstr "Intervalo de numerado:"
+
+#: mousepad/mousepad-print.c:615
+msgid ""
+"The interval at which to print line numbers. For example a value of 1 will "
+"print a line number on each line, a value of 2 will print a line number on "
+"every other line, and so on."
+msgstr "La intervalo, laŭ kiu presi numerojn de linioj. Ekzemple, valoro 1 presos numeron ĉe ĉiu linio, valoro 2 presos numeron ĉe ĉiu dua linio, kaj tiel plu."
+
+#: mousepad/mousepad-print.c:626
+msgid "Enable text _wrapping"
+msgstr "Ŝalti _linifaldon"
+
+#: mousepad/mousepad-print.c:633
+msgid "Enable _syntax highlighting"
+msgstr "Ŝalti _sintaksan emfazon"
+
+#: mousepad/mousepad-print.c:645
+msgid "Fonts"
+msgstr "Tiparoj"
+
+#: mousepad/mousepad-print.c:661
+msgid "Header:"
+msgstr "Kapo:"
+
+#: mousepad/mousepad-print.c:675
+msgid "Body:"
+msgstr "Korpo:"
+
+#: mousepad/mousepad-print.c:689
+msgid "Line numbers:"
+msgstr "Numeroj de linioj:"
+
+#: mousepad/mousepad-replace-dialog.c:169
+msgid "_Replace All"
+msgstr "_Anstataŭigi ĉiujn"
+
+#: mousepad/mousepad-replace-dialog.c:169
+#: mousepad/mousepad-replace-dialog.c:267
+msgid "_Replace"
+msgstr "_Anstataŭigi"
+
+#. set dialog properties
+#: mousepad/mousepad-replace-dialog.c:256
+msgid "Find and Replace"
+msgstr "Trovi kaj anstataŭigi"
+
+#. dialog buttons
+#: mousepad/mousepad-replace-dialog.c:262
+#: mousepad/resources/gtk/menus-common.ui:157
+msgid "_Find"
+msgstr "_Trovi"
+
+#: mousepad/mousepad-replace-dialog.c:271
+msgid "_Close"
+msgstr "_Fermi"
+
+#: mousepad/mousepad-replace-dialog.c:289
+msgid "_Search for:"
+msgstr "_Serĉi:"
+
+#: mousepad/mousepad-replace-dialog.c:323
+msgid "Replace _with:"
+msgstr "Anstataŭigi _per:"
+
+#: mousepad/mousepad-replace-dialog.c:345
+msgid "Search _direction:"
+msgstr "_Direkto de serĉo:"
+
+#: mousepad/mousepad-replace-dialog.c:354
+msgid "Up"
+msgstr "Supren"
+
+#: mousepad/mousepad-replace-dialog.c:355
+msgid "Down"
+msgstr "Malsupren"
+
+#. wrap around
+#: mousepad/mousepad-replace-dialog.c:364
+msgid "_Wrap around"
+msgstr "_Reiri al la komenco"
+
+#. case sensitive
+#. check button for case sensitive, including the proxy menu item
+#: mousepad/mousepad-replace-dialog.c:371 mousepad/mousepad-search-bar.c:286
+#: mousepad/mousepad-search-bar.c:294
+msgid "Match _case"
+msgstr "_Usklecodistinga"
+
+#. match whole word
+#. check button for matching whole words, including the proxy menu item
+#: mousepad/mousepad-replace-dialog.c:380 mousepad/mousepad-search-bar.c:300
+#: mousepad/mousepad-search-bar.c:308
+msgid "_Match whole word"
+msgstr "_Kongrui kun tuta vorto"
+
+#. enable regex search
+#. check button for enabling regex, including the proxy menu item
+#: mousepad/mousepad-replace-dialog.c:389 mousepad/mousepad-search-bar.c:314
+#: mousepad/mousepad-search-bar.c:322
+msgid "Regular e_xpression"
+msgstr "Regula _esprimo"
+
+#: mousepad/mousepad-replace-dialog.c:403
+msgid "Replace _all in:"
+msgstr "_Anstataŭigi ĉiujn en:"
+
+#: mousepad/mousepad-replace-dialog.c:408
+msgid "Selection"
+msgstr "Elektaĵo"
+
+#: mousepad/mousepad-replace-dialog.c:409
+msgid "Document"
+msgstr "Dokumento"
+
+#: mousepad/mousepad-replace-dialog.c:410
+msgid "All Documents"
+msgstr "Ĉiuj dokumentoj"
+
+#: mousepad/mousepad-replace-dialog.c:615 mousepad/mousepad-search-bar.c:470
+#, c-format
+msgid "%d of %d match"
+msgid_plural "%d of %d matches"
+msgstr[0] "%d el %d kongruo"
+msgstr[1] "%d el %d kongruoj"
+
+#: mousepad/mousepad-replace-dialog.c:618 mousepad/mousepad-search-bar.c:473
+#, c-format
+msgid "%d match"
+msgid_plural "%d matches"
+msgstr[0] "%d kongruo"
+msgstr[1] "%d kongruoj"
+
+#: mousepad/mousepad-statusbar.c:121
+msgid "Choose a filetype"
+msgstr "Elekti dosiertipon"
+
+#. language/filetype
+#: mousepad/mousepad-statusbar.c:127 mousepad/mousepad-statusbar.c:275
+msgid "Filetype: None"
+msgstr "Dosiertipo: Nenia"
+
+#: mousepad/mousepad-statusbar.c:160
+msgid "Toggle the overwrite mode"
+msgstr "Baskuligi la anstataŭigan reĝimon"
+
+#. overwrite label
+#: mousepad/mousepad-statusbar.c:166
+msgid "OVR"
+msgstr "ANS"
+
+#: mousepad/mousepad-statusbar.c:241
+#, c-format
+msgid "Line: %d Column: %d Selection: %d"
+msgstr "Linio: %d Kolumno: %d Elektaĵo: %d"
+
+#: mousepad/mousepad-statusbar.c:244
+#, c-format
+msgid "Line: %d Column: %d"
+msgstr "Linio: %d Kolumno: %d"
+
+#: mousepad/mousepad-statusbar.c:278
+#, c-format
+msgid "Filetype: %s"
+msgstr "Dosiertipo: %s"
+
+#. add the label with the root warning
+#: mousepad/mousepad-window.c:1162
+msgid "Warning: you are using the root account. You may harm your system."
+msgstr "Averto: vi uzas la konton de la ĉefuzanto (root). Vi povas difekti vian sistemon."
+
+#: mousepad/mousepad-window.c:2492
+msgid "Read Only"
+msgstr "Nurlega"
+
+#: mousepad/mousepad-window.c:2496
+msgid "Viewer Mode"
+msgstr "Vidiga reĝimo"
+
+#: mousepad/mousepad-window.c:3555
+#, c-format
+msgid "Use '%s' as template"
+msgstr "Uzi '%s' kiel ŝablonon"
+
+#: mousepad/mousepad-window.c:3581
+#, c-format
+msgid ""
+"No template files found in\n"
+"'%s'"
+msgstr "Neniuj ŝablonaj dosieroj trovitaj en\n'%s'"
+
+#: mousepad/mousepad-window.c:3646
+#, c-format
+msgid ""
+"Missing Templates directory\n"
+"'%s'"
+msgstr "Mankas la dosierujo de ŝablonoj\n'%s'"
+
+#. create suitable text label for the "Other" menu
+#: mousepad/mousepad-window.c:3698
+#, c-format
+msgid "Ot_her (%d)..."
+msgstr "Ali_a (%d)..."
+
+#: mousepad/mousepad-window.c:3708
+msgid "Ot_her..."
+msgstr "Ali_a..."
+
+#: mousepad/mousepad-window.c:3807
+msgid "Revert to the saved version of the file"
+msgstr "Reveni al la konservita versio de la dosiero"
+
+#: mousepad/mousepad-window.c:3813 mousepad/resources/gtk/menus-common.ui:73
+msgid "Reload file from disk"
+msgstr "Reŝargi la dosieron de la disko"
+
+#: mousepad/mousepad-window.c:3819
+msgid "Leave fullscreen mode"
+msgstr "Forlasi la tutekranan reĝimon"
+
+#: mousepad/mousepad-window.c:3824 mousepad/resources/gtk/menus-common.ui:187
+msgid "Make the window fullscreen"
+msgstr "Tutekranigi la fenestron"
+
+#: mousepad/mousepad-window.c:4066
+#, c-format
+msgid "Open '%s'"
+msgstr "Malfermi '%s'"
+
+#: mousepad/mousepad-window.c:4097
+msgid "No items found"
+msgstr "Neniuj eroj trovitaj"
+
+#: mousepad/mousepad-window.c:4097
+msgid "History disabled"
+msgstr "Historio malebligita"
+
+#. set error message
+#: mousepad/mousepad-window.c:4466
+#, c-format
+msgid "Templates should be %s valid"
+msgstr "Ŝablonoj devas esti validaj laŭ %s"
+
+#. set error message
+#: mousepad/mousepad-window.c:4472
+msgid "Reading the template failed"
+msgstr "Legado de la ŝablono malsukcesis"
+
+#. set error message
+#: mousepad/mousepad-window.c:4477
+msgid "Loading the template failed"
+msgstr "Ŝargado de la ŝablono malsukcesis"
+
+#. show the error
+#: mousepad/mousepad-window.c:4924
+msgid "Failed to reload the document"
+msgstr "Malsukcesis reŝargi la dokumenton"
+
+#. show the error
+#: mousepad/mousepad-window.c:4959
+msgid "Failed to print the document"
+msgstr "Malsukcesis presi la dokumenton"
+
+#: mousepad/resources/gtk/menus.ui:19
+msgid "_File"
+msgstr "_Dosiero"
+
+#: mousepad/resources/gtk/menus.ui:20
+msgid "File menu"
+msgstr "Dosiera menuo"
+
+#: mousepad/resources/gtk/menus.ui:27
+msgid "New _Window"
+msgstr "Nova _fenestro"
+
+#: mousepad/resources/gtk/menus.ui:28
+msgid "Create a new document in a new window"
+msgstr "Krei novan dokumenton en nova fenestro"
+
+#: mousepad/resources/gtk/menus.ui:32
+msgid "New From Te_mplate"
+msgstr "Nova el ŝa_blono"
+
+#: mousepad/resources/gtk/menus.ui:33
+msgid "Create a new document from a template"
+msgstr "Krei novan dokumenton el ŝablono"
+
+#: mousepad/resources/gtk/menus.ui:43
+msgid "Op_en Recent"
+msgstr "Mal_fermi lastatempan"
+
+#: mousepad/resources/gtk/menus.ui:44
+msgid "Open a recently used file"
+msgstr "Malfermi lastatempe uzitan dosieron"
+
+#: mousepad/resources/gtk/menus.ui:50
+msgid "Clear _History"
+msgstr "Viŝi _historion"
+
+#: mousepad/resources/gtk/menus.ui:51
+msgid "Clear the recently used files history"
+msgstr "Viŝi la historion de lastatempe uzitaj dosieroj"
+
+#: mousepad/resources/gtk/menus.ui:68
+msgid "Save A_ll"
+msgstr "Kon_servi ĉion"
+
+#: mousepad/resources/gtk/menus.ui:69
+msgid "Save all document in this window"
+msgstr "Konservi ĉiujn dokumentojn en ĉi tiu fenestro"
+
+#: mousepad/resources/gtk/menus.ui:79
+msgid "_Print..."
+msgstr "_Presi..."
+
+#: mousepad/resources/gtk/menus.ui:80
+msgid "Print the current document"
+msgstr "Presi la nunan dokumenton"
+
+#: mousepad/resources/gtk/menus.ui:97
+msgid "_Close Window"
+msgstr "_Fermi fenestron"
+
+#: mousepad/resources/gtk/menus.ui:98
+msgid "Close this window"
+msgstr "Fermi ĉi tiun fenestron"
+
+#: mousepad/resources/gtk/menus.ui:102
+msgid "_Quit"
+msgstr "_Eliri"
+
+#: mousepad/resources/gtk/menus.ui:103
+msgid "Quit Mousepad"
+msgstr "Eliri el Mousepad"
+
+#: mousepad/resources/gtk/menus.ui:111
+msgid "_Edit"
+msgstr "_Redakti"
+
+#: mousepad/resources/gtk/menus.ui:112
+msgid "Edit menu"
+msgstr "Redakta menuo"
+
+#: mousepad/resources/gtk/menus.ui:130
+msgid "Preferences..."
+msgstr "Agordoj..."
+
+#: mousepad/resources/gtk/menus.ui:131
+msgid "Show the preferences dialog"
+msgstr "Montri la agordan dialogon"
+
+#: mousepad/resources/gtk/menus.ui:139
+msgid "_Search"
+msgstr "_Serĉi"
+
+#: mousepad/resources/gtk/menus.ui:140
+msgid "Search menu"
+msgstr "Serĉa menuo"
+
+#: mousepad/resources/gtk/menus.ui:147
+msgid "Find _Next"
+msgstr "Trovi _sekvan"
+
+#: mousepad/resources/gtk/menus.ui:148
+msgid "Search forwards for the same text"
+msgstr "Serĉi antaŭen la saman tekston"
+
+#: mousepad/resources/gtk/menus.ui:152
+msgid "Find _Previous"
+msgstr "Trovi _antaŭan"
+
+#: mousepad/resources/gtk/menus.ui:153
+msgid "Search backwards for the same text"
+msgstr "Serĉi malantaŭen la saman tekston"
+
+#: mousepad/resources/gtk/menus.ui:163
+msgid "_Incremental Search"
+msgstr "_Pogranda serĉo"
+
+#: mousepad/resources/gtk/menus.ui:164
+msgid "Automatically select the search result and scroll the view"
+msgstr "Aŭtomate elekti la serĉrezulton kaj rulumi la vidon"
+
+#: mousepad/resources/gtk/menus.ui:168
+msgid "Highlight _All"
+msgstr "_Emfazi ĉiujn"
+
+#: mousepad/resources/gtk/menus.ui:169
+msgid "Highlight the search matches"
+msgstr "Emfazi la kongruojn de la serĉo"
+
+#: mousepad/resources/gtk/menus.ui:183
+msgid "_View"
+msgstr "_Vido"
+
+#: mousepad/resources/gtk/menus.ui:184
+msgid "View menu"
+msgstr "Vida menuo"
+
+#: mousepad/resources/gtk/menus.ui:187
+msgid "Select F_ont..."
+msgstr "Elekti _tiparon..."
+
+#: mousepad/resources/gtk/menus.ui:188
+msgid "Change the editor font"
+msgstr "Ŝanĝi la tiparon de la redaktilo"
+
+#: mousepad/resources/gtk/menus.ui:195
+msgid "_Color Scheme"
+msgstr "_Kolorskemo"
+
+#: mousepad/resources/gtk/menus.ui:196
+msgid "Color scheme to use for the text view"
+msgstr "Kolorskemo uzota por la teksta vido"
+
+#: mousepad/resources/gtk/menus.ui:199
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:120
+msgid "None"
+msgstr "Nenia"
+
+#: mousepad/resources/gtk/menus.ui:200
+msgid "No style scheme"
+msgstr "Neniu stilskemo"
+
+#: mousepad/resources/gtk/menus.ui:209
+msgid "Line N_umbers"
+msgstr "N_umeroj de linioj"
+
+#: mousepad/resources/gtk/menus.ui:210
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:244
+msgid "Show line numbers"
+msgstr "Montri numerojn de linioj"
+
+#: mousepad/resources/gtk/menus.ui:216 mousepad/resources/gtk/menus.ui:445
+msgid "_Menubar"
+msgstr "_Menubreto"
+
+#: mousepad/resources/gtk/menus.ui:217 mousepad/resources/gtk/menus.ui:446
+msgid "Change the visibility of the main menubar"
+msgstr "Ŝanĝi la videblecon de la ĉefa menubreto"
+
+#: mousepad/resources/gtk/menus.ui:221
+msgid "_Toolbar"
+msgstr "_Ilobreto"
+
+#: mousepad/resources/gtk/menus.ui:222
+msgid "Change the visibility of the toolbar"
+msgstr "Ŝanĝi la videblecon de la ilobreto"
+
+#: mousepad/resources/gtk/menus.ui:226
+msgid "St_atusbar"
+msgstr "St_ata breto"
+
+#: mousepad/resources/gtk/menus.ui:227
+msgid "Change the visibility of the statusbar"
+msgstr "Ŝanĝi la videblecon de la stata breto"
+
+#: mousepad/resources/gtk/menus.ui:240
+msgid "_Document"
+msgstr "_Dokumento"
+
+#: mousepad/resources/gtk/menus.ui:241
+msgid "Document menu"
+msgstr "Dokumenta menuo"
+
+#: mousepad/resources/gtk/menus.ui:245
+msgid "_Word Wrap"
+msgstr "_Linifaldo"
+
+#: mousepad/resources/gtk/menus.ui:246
+msgid "Toggle breaking lines in between words"
+msgstr "Baskuligi rompon de linioj inter vortoj"
+
+#: mousepad/resources/gtk/menus.ui:250
+msgid "_Auto Indent"
+msgstr "_Aŭtomata alineŝovo"
+
+#: mousepad/resources/gtk/menus.ui:251
+msgid "Auto indent a new line"
+msgstr "Aŭtomate ŝovi novan linion"
+
+#: mousepad/resources/gtk/menus.ui:255
+msgid "Tab _Size"
+msgstr "_Larĝo de tabo"
+
+#: mousepad/resources/gtk/menus.ui:256
+msgid "The number of space characters for a tabulation"
+msgstr "La nombro da spacetoj por tabo"
+
+#: mousepad/resources/gtk/menus.ui:260
+msgid "Two spaces"
+msgstr "Du spacetoj"
+
+#: mousepad/resources/gtk/menus.ui:266
+msgid "Three spaces"
+msgstr "Tri spacetoj"
+
+#: mousepad/resources/gtk/menus.ui:272
+msgid "Four spaces"
+msgstr "Kvar spacetoj"
+
+#: mousepad/resources/gtk/menus.ui:278
+msgid "Eight spaces"
+msgstr "Ok spacetoj"
+
+#: mousepad/resources/gtk/menus.ui:283
+msgid "Other..."
+msgstr "Alia..."
+
+#: mousepad/resources/gtk/menus.ui:284
+msgid "Set custom tab size"
+msgstr "Agordi propran larĝon de tabo"
+
+#: mousepad/resources/gtk/menus.ui:291
+msgid "Insert _Spaces"
+msgstr "Enmeti _spacetojn"
+
+#: mousepad/resources/gtk/menus.ui:292
+msgid "Insert spaces when the tab button is pressed"
+msgstr "Enmeti spacetojn, kiam la taba klavo estas premita"
+
+#: mousepad/resources/gtk/menus.ui:300
+msgid "_Filetype"
+msgstr "Dosier_tipo"
+
+#: mousepad/resources/gtk/menus.ui:301
+msgid "Language to use for syntax highlighting"
+msgstr "Lingvo uzota por sintaksa emfazo"
+
+#: mousepad/resources/gtk/menus.ui:304
+msgid "Plain Text"
+msgstr "Simpla teksto"
+
+#: mousepad/resources/gtk/menus.ui:305
+msgid "No filetype"
+msgstr "Neniu dosiertipo"
+
+#: mousepad/resources/gtk/menus.ui:314
+msgid "Line E_nding"
+msgstr "Li_nifino"
+
+#: mousepad/resources/gtk/menus.ui:315
+msgid "Character(s) to use as end of line"
+msgstr "Signo(j) uzota(j) kiel linifino"
+
+#: mousepad/resources/gtk/menus.ui:318
+msgid "Set the line ending of the document to Unix (LF)"
+msgstr "Agordi la linifinon de la dokumento al Unikso (LF)"
+
+#: mousepad/resources/gtk/menus.ui:324
+msgid "Set the line ending of the document to Mac (CR)"
+msgstr "Agordi la linifinon de la dokumento al Mac (CR)"
+
+#: mousepad/resources/gtk/menus.ui:330
+msgid "Set the line ending of the document to DOS / Windows (CR LF)"
+msgstr "Agordi la linifinon de la dokumento al DOS / Vindozo (CR LF)"
+
+#: mousepad/resources/gtk/menus.ui:338
+msgid "Write Unicode _BOM"
+msgstr "Skribi Unikodan _BOM"
+
+#: mousepad/resources/gtk/menus.ui:339
+msgid "Store the byte-order mark in the file"
+msgstr "Konservi la bajtordan markon en la dosiero"
+
+#: mousepad/resources/gtk/menus.ui:343
+msgid "_Viewer Mode"
+msgstr "_Vidiga reĝimo"
+
+#: mousepad/resources/gtk/menus.ui:344
+msgid "Disallow modifications via keyboard / mouse"
+msgstr "Malpermesi modifojn per klavaro / muso"
+
+#: mousepad/resources/gtk/menus.ui:350
+msgid "_Previous Tab"
+msgstr "A_ntaŭa langeto"
+
+#: mousepad/resources/gtk/menus.ui:351
+msgid "Select the previous tab"
+msgstr "Elekti la antaŭan langeton"
+
+#: mousepad/resources/gtk/menus.ui:356
+msgid "_Next Tab"
+msgstr "_Sekva langeto"
+
+#: mousepad/resources/gtk/menus.ui:357
+msgid "Select the next tab"
+msgstr "Elekti la sekvan langeton"
+
+#: mousepad/resources/gtk/menus.ui:367
+msgid "_Help"
+msgstr "_Helpo"
+
+#: mousepad/resources/gtk/menus.ui:368
+msgid "Help menu"
+msgstr "Helpa menuo"
+
+#: mousepad/resources/gtk/menus.ui:370
+msgid "_Contents"
+msgstr "_Enhavo"
+
+#: mousepad/resources/gtk/menus.ui:371
+msgid "Display the Mousepad user manual"
+msgstr "Montri la manlibron de Mousepad"
+
+#: mousepad/resources/gtk/menus.ui:376
+msgid "_About"
+msgstr "_Pri"
+
+#: mousepad/resources/gtk/menus.ui:377
+msgid "About this application"
+msgstr "Pri ĉi tiu aplikaĵo"
+
+#: mousepad/resources/gtk/menus-common.ui:36
+msgid "_New"
+msgstr "_Nova"
+
+#: mousepad/resources/gtk/menus-common.ui:37
+msgid "Create a new document"
+msgstr "Krei novan dokumenton"
+
+#: mousepad/resources/gtk/menus-common.ui:45
+msgid "_Open..."
+msgstr "_Malfermi..."
+
+#: mousepad/resources/gtk/menus-common.ui:46
+msgid "Open a file"
+msgstr "Malfermi dosieron"
+
+#: mousepad/resources/gtk/menus-common.ui:55
+msgid "Save the current document"
+msgstr "Konservi la nunan dokumenton"
+
+#: mousepad/resources/gtk/menus-common.ui:63
+msgid "Save _As..."
+msgstr "Konser_vi kiel..."
+
+#: mousepad/resources/gtk/menus-common.ui:64
+msgid "Save current document as another file"
+msgstr "Konservi la nunan dokumenton kiel alian dosieron"
+
+#: mousepad/resources/gtk/menus-common.ui:82
+msgid "_Detach Tab"
+msgstr "_Disigi langeton"
+
+#: mousepad/resources/gtk/menus-common.ui:83
+msgid "Move the current document to a new window"
+msgstr "Movi la nunan dokumenton al nova fenestro"
+
+#: mousepad/resources/gtk/menus-common.ui:90
+msgid "Close _Tab"
+msgstr "Fermi _langeton"
+
+#: mousepad/resources/gtk/menus-common.ui:91
+msgid "Close the current document"
+msgstr "Fermi la nunan dokumenton"
+
+#: mousepad/resources/gtk/menus-common.ui:101
+msgid "_Undo"
+msgstr "_Malfari"
+
+#: mousepad/resources/gtk/menus-common.ui:102
+msgid "Undo the last action"
+msgstr "Malfari la lastan agon"
+
+#: mousepad/resources/gtk/menus-common.ui:110
+msgid "_Redo"
+msgstr "_Refari"
+
+#: mousepad/resources/gtk/menus-common.ui:111
+msgid "Redo the last undone action"
+msgstr "Refari la laste malfaritan agon"
+
+#: mousepad/resources/gtk/menus-common.ui:119
+msgid "Cu_t"
+msgstr "El_tondi"
+
+#: mousepad/resources/gtk/menus-common.ui:120
+msgid "Cut the selection"
+msgstr "Eltondi la elektaĵon"
+
+#: mousepad/resources/gtk/menus-common.ui:128
+msgid "_Copy"
+msgstr "_Kopii"
+
+#: mousepad/resources/gtk/menus-common.ui:129
+msgid "Copy the selection"
+msgstr "Kopii la elektaĵon"
+
+#: mousepad/resources/gtk/menus-common.ui:137
+msgid "_Paste"
+msgstr "_Alglui"
+
+#: mousepad/resources/gtk/menus-common.ui:138
+msgid "Paste the clipboard"
+msgstr "Alglui el la tondujo"
+
+#: mousepad/resources/gtk/menus-common.ui:146
+msgid "Select _All"
+msgstr "_Elekti ĉion"
+
+#: mousepad/resources/gtk/menus-common.ui:147
+msgid "Select the text in the entire document"
+msgstr "Elekti la tekston en la tuta dokumento"
+
+#: mousepad/resources/gtk/menus-common.ui:158
+msgid "Search for text"
+msgstr "Serĉi tekston"
+
+#: mousepad/resources/gtk/menus-common.ui:166
+msgid "Find and Rep_lace..."
+msgstr "Trovi kaj an_stataŭigi..."
+
+#: mousepad/resources/gtk/menus-common.ui:167
+msgid "Search for and replace text"
+msgstr "Serĉi kaj anstataŭigi tekston"
+
+#: mousepad/resources/gtk/menus-common.ui:175
+msgid "_Go to..."
+msgstr "_Iri al..."
+
+#: mousepad/resources/gtk/menus-common.ui:176
+msgid "Go to a specific location in the document"
+msgstr "Iri al difinita loko en la dokumento"
+
+#: mousepad/resources/gtk/menus-common.ui:186
+msgid "_Fullscreen"
+msgstr "_Tutekrana"
+
+#: mousepad/resources/gtk/menus-common.ui:235
+msgid "Paste _Special"
+msgstr "_Speciale alglui"
+
+#: mousepad/resources/gtk/menus-common.ui:236
+msgid "Paste the clipboard in a special way"
+msgstr "Alglui el la tondujo en speciala maniero"
+
+#: mousepad/resources/gtk/menus-common.ui:238
+msgid "Paste from _History"
+msgstr "Alglui el _historio"
+
+#: mousepad/resources/gtk/menus-common.ui:239
+msgid "Paste from the clipboard history"
+msgstr "Alglui el la historio de la tondujo"
+
+#: mousepad/resources/gtk/menus-common.ui:243
+msgid "Paste as _Column"
+msgstr "Alglui kiel _kolumnon"
+
+#: mousepad/resources/gtk/menus-common.ui:244
+msgid "Paste the clipboard text into a column"
+msgstr "Alglui la tekston de la tondujo en kolumnon"
+
+#: mousepad/resources/gtk/menus-common.ui:249
+msgid "_Delete Selection"
+msgstr "_Forigi elektaĵon"
+
+#: mousepad/resources/gtk/menus-common.ui:250
+msgid "Delete the current selection"
+msgstr "Forigi la nunan elektaĵon"
+
+#: mousepad/resources/gtk/menus-common.ui:255
+msgid "Delete _Line"
+msgstr "Forigi _linion"
+
+#: mousepad/resources/gtk/menus-common.ui:256
+msgid "Delete the current line"
+msgstr "Forigi la nunan linion"
+
+#: mousepad/resources/gtk/menus-common.ui:263
+msgid "Conve_rt"
+msgstr "Konve_rti"
+
+#: mousepad/resources/gtk/menus-common.ui:264
+msgid "Convert text in different ways"
+msgstr "Konverti tekston diversmaniere"
+
+#: mousepad/resources/gtk/menus-common.ui:267
+msgid "To _Lowercase"
+msgstr "Al _minuskloj"
+
+#: mousepad/resources/gtk/menus-common.ui:268
+msgid "Change the case of the selection to lowercase"
+msgstr "Ŝanĝi la elektaĵon al minuskloj"
+
+#: mousepad/resources/gtk/menus-common.ui:272
+msgid "To _Uppercase"
+msgstr "Al _majuskloj"
+
+#: mousepad/resources/gtk/menus-common.ui:273
+msgid "Change the case of the selection to uppercase"
+msgstr "Ŝanĝi la elektaĵon al majuskloj"
+
+#: mousepad/resources/gtk/menus-common.ui:277
+msgid "To _Title Case"
+msgstr "Al _titola uskleco"
+
+#: mousepad/resources/gtk/menus-common.ui:278
+msgid "Change the case of the selection to title case"
+msgstr "Ŝanĝi la elektaĵon al titola uskleco"
+
+#: mousepad/resources/gtk/menus-common.ui:282
+msgid "To _Opposite Case"
+msgstr "Al mal_a uskleco"
+
+#: mousepad/resources/gtk/menus-common.ui:283
+msgid "Change the case of the selection opposite case"
+msgstr "Ŝanĝi la elektaĵon al mala uskleco"
+
+#: mousepad/resources/gtk/menus-common.ui:289
+msgid "_Tabs to Spaces"
+msgstr "_Taboj al spacetoj"
+
+#: mousepad/resources/gtk/menus-common.ui:290
+msgid "Convert all tabs to spaces in the selection or document"
+msgstr "Konverti ĉiujn tabojn al spacetoj en la elektaĵo aŭ dokumento"
+
+#: mousepad/resources/gtk/menus-common.ui:294
+msgid "_Leading Spaces to Tabs"
+msgstr "_Komencaj spacetoj al taboj"
+
+#: mousepad/resources/gtk/menus-common.ui:295
+msgid ""
+"Convert all the leading spaces to tabs in the selected line(s) or document"
+msgstr "Konverti ĉiujn komencajn spacetojn al taboj en la elektita(j) linio(j) aŭ dokumento"
+
+#: mousepad/resources/gtk/menus-common.ui:301
+msgid "St_rip Trailing Spaces"
+msgstr "Fo_rigi finajn spacetojn"
+
+#: mousepad/resources/gtk/menus-common.ui:302
+msgid "Remove all the trailing spaces from the selected line(s) or document"
+msgstr "Forigi ĉiujn finajn spacetojn el la elektita(j) linio(j) aŭ dokumento"
+
+#: mousepad/resources/gtk/menus-common.ui:308
+msgid "_Transpose"
+msgstr "_Transponi"
+
+#: mousepad/resources/gtk/menus-common.ui:309
+msgid "Reverse the order of something"
+msgstr "Inversigi la ordon de io"
+
+#: mousepad/resources/gtk/menus-common.ui:315
+msgid "_Move"
+msgstr "_Movi"
+
+#: mousepad/resources/gtk/menus-common.ui:316
+msgid "Move content in different ways"
+msgstr "Movi enhavon diversmaniere"
+
+#: mousepad/resources/gtk/menus-common.ui:318
+msgid "One Line _Up"
+msgstr "Unu linion s_upren"
+
+#: mousepad/resources/gtk/menus-common.ui:319
+msgid "Move lines one line up"
+msgstr "Movi liniojn unu linion supren"
+
+#: mousepad/resources/gtk/menus-common.ui:323
+msgid "One Line _Down"
+msgstr "Unu linion mal_supren"
+
+#: mousepad/resources/gtk/menus-common.ui:324
+msgid "Move lines one line down"
+msgstr "Movi liniojn unu linion malsupren"
+
+#: mousepad/resources/gtk/menus-common.ui:328
+msgid "One Word _Left"
+msgstr "Unu vorton ma_ldekstren"
+
+#: mousepad/resources/gtk/menus-common.ui:329
+msgid "Move words one word left"
+msgstr "Movi vortojn unu vorton maldekstren"
+
+#: mousepad/resources/gtk/menus-common.ui:333
+msgid "One Word _Right"
+msgstr "Unu vorton _dekstren"
+
+#: mousepad/resources/gtk/menus-common.ui:334
+msgid "Move words one word right"
+msgstr "Movi vortojn unu vorton dekstren"
+
+#: mousepad/resources/gtk/menus-common.ui:339
+msgid "Dup_licate Line / Selection"
+msgstr "Duob_ligi linion / elektaĵon"
+
+#: mousepad/resources/gtk/menus-common.ui:340
+msgid "Duplicate the current line or selection"
+msgstr "Duobligi la nunan linion aŭ elektaĵon"
+
+#: mousepad/resources/gtk/menus-common.ui:344
+msgid "_Increase Indent"
+msgstr "_Pliigi alineŝovon"
+
+#: mousepad/resources/gtk/menus-common.ui:345
+msgid "Increase the indentation of the selection or current line"
+msgstr "Pliigi la alineŝovon de la elektaĵo aŭ nuna linio"
+
+#: mousepad/resources/gtk/menus-common.ui:350
+msgid "_Decrease Indent"
+msgstr "_Malpliigi alineŝovon"
+
+#: mousepad/resources/gtk/menus-common.ui:351
+msgid "Decrease the indentation of the selection or current line"
+msgstr "Malpliigi la alineŝovon de la elektaĵo aŭ nuna linio"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:13
+msgid "Insert Tabs"
+msgstr "Enmeti tabojn"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:16
+msgid "Insert Spaces"
+msgstr "Enmeti spacetojn"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:39
+msgid "Never"
+msgstr "Neniam"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:43
+msgid "First key press"
+msgstr "Unua klavpremo"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:47
+msgid "Second key press"
+msgstr "Dua klavpremo"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:51
+msgid "Always"
+msgstr "Ĉiam"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:89
+msgid "never"
+msgstr "neniam"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:93
+msgid "after a crash"
+msgstr "post kraŝo"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:97
+msgid "unsaved documents"
+msgstr "nekonservitajn dokumentojn"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:101
+msgid "saved documents"
+msgstr "konservitajn dokumentojn"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:105
+msgid "always"
+msgstr "ĉiam"
+
+#. Preceded by: "Open files in:"
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:141
+msgid "new tabs"
+msgstr "novaj langetoj"
+
+#. Preceded by: "Open files in:"
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:145
+msgid "new windows"
+msgstr "novaj fenestroj"
+
+#. Preceded by: "Open files in:"
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:149
+msgid "new tabs in a new window"
+msgstr "novaj langetoj en nova fenestro"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:164
+msgid "Menu"
+msgstr "Menuo"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:168
+msgid "Small Toolbar"
+msgstr "Malgranda ilobreto"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:172
+msgid "Large Toolbar"
+msgstr "Granda ilobreto"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:176
+msgid "Button"
+msgstr "Butono"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:180
+msgid "Drag & Drop"
+msgstr "Ŝovi kaj demeti"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:184
+msgid "Dialog"
+msgstr "Dialogo"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:199
+msgid "Icons Only"
+msgstr "Nur bildsimboloj"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:203
+msgid "Text Only"
+msgstr "Nur teksto"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:207
+msgid "Text Below Icons"
+msgstr "Teksto sub bildsimboloj"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:211
+msgid "Text Beside Icons"
+msgstr "Teksto apud bildsimboloj"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:258
+msgid "Display whitespace"
+msgstr "Montri blankspacon"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:272
+msgid "Display line endings"
+msgstr "Montri linifinojn"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:290
+msgid "Long line margin at column:"
+msgstr "Marĝeno de longaj linioj ĉe kolumno:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:341
+msgid "Highlight current line"
+msgstr "Emfazi la nunan linion"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:355
+msgid "Highlight matching brackets"
+msgstr "Emfazi kongruajn krampojn"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:369
+msgid "Wrap long lines"
+msgstr "Faldi longajn liniojn"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:386
+msgid "<b>Display</b>"
+msgstr "<b>Montrado</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:414
+msgid "Use system monospace font"
+msgstr "Uzi la sisteman egallarĝan tiparon"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:442
+msgid "<b>Font</b>"
+msgstr "<b>Tiparo</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:489
+msgid "<b>Color Scheme</b>"
+msgstr "<b>Kolorskemo</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:505
+msgid "View"
+msgstr "Vido"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:537
+msgid "Tab width:"
+msgstr "Larĝo de tabo:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:548
+msgid "Tab mode:"
+msgstr "Reĝimo de tabo:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:590
+msgid "Enable automatic indentation"
+msgstr "Ŝalti aŭtomatan alineŝovon"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:607
+msgid "<b>Indentation</b>"
+msgstr "<b>Alineŝovo</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:634
+msgid "Tab: Indent selection (Shift+Tab: Unindent)"
+msgstr "Tabo: Ŝovi la elektaĵon (Majuskliga+Tabo: Malŝovi)"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:637
+msgid "Indent/unindent the currently selected text or the current line"
+msgstr "Ŝovi/malŝovi la nun elektitan tekston aŭ la nunan linion"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:656
+msgid "Backspace: Delete indent spaces as tabs"
+msgstr "Retropaŝo: Forigi alineŝovajn spacetojn kvazaŭ tabojn"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:671
+msgid "Home/End: Detect leading/trailing whitespace:"
+msgstr "Hejmen/Finen: Detekti komencan/finan blankspacon:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:713
+msgid "<b>Smart Keys</b>"
+msgstr "<b>Inteligentaj klavoj</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:732
+#: plugins/gspell-plugin/mousepad-plugin-gspell.c:50
+msgid "Editor"
+msgstr "Redaktilo"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:763
+msgid "Client-side decorations (restart required)"
+msgstr "Klientflanka ornamado (postulas restarton)"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:777
+msgid "Show full filename in title bar"
+msgstr "Montri plenan dosiernomon en la titola breto"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:791
+msgid "Show application name in title bar"
+msgstr "Montri nomon de aplikaĵo en la titola breto"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:805
+msgid "Remember window size"
+msgstr "Memori grandon de fenestro"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:819
+msgid "Remember window position"
+msgstr "Memori pozicion de fenestro"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:833
+msgid "Remember window state"
+msgstr "Memori staton de fenestro"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:850
+msgid "<b>General</b>"
+msgstr "<b>Ĝenerala</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:878
+msgid "Show toolbar"
+msgstr "Montri ilobreton"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:894
+msgid "Style:"
+msgstr "Stilo:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:906
+msgid "Icon Size:"
+msgstr "Grando de bildsimboloj:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:955
+msgid "<b>Toolbar</b>"
+msgstr "<b>Ilobreto</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:982
+msgid "Always show tabs even with one file"
+msgstr "Ĉiam montri langetojn, eĉ kun unu dosiero"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:996
+msgid "Expand tabs to fill available space"
+msgstr "Etendi langetojn por plenigi la disponeblan spacon"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1010
+msgid "Cycled notebook tab switching"
+msgstr "Cikla ŝanĝado de langetoj"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1030
+msgid "Open files in:"
+msgstr "Malfermi dosierojn en:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1074
+msgid "<b>Notebook Tabs</b>"
+msgstr "<b>Langetoj</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1093
+msgid "Window"
+msgstr "Fenestro"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1124
+msgid "Ensure new line at file end"
+msgstr "Certigi novan linion ĉe la fino de dosiero"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1138
+msgid "Make a copy with '~' suffix"
+msgstr "Fari kopion kun la sufikso '~'"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1155
+msgid "<b>File Saving</b>"
+msgstr "<b>Konservado de dosieroj</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1188
+msgid "Session restore:"
+msgstr "Restaŭro de seanco:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1200
+msgid ""
+"When \"unsaved documents\" or \"always\" is selected, Mousepad won't ask for"
+" saving modified documents when quitting"
+msgstr "Se \"nekonservitajn dokumentojn\" aŭ \"ĉiam\" estas elektita, Mousepad ne demandos pri konservado de modifitaj dokumentoj ĉe eliro"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1233
+msgid "Recent file menu length:"
+msgstr "Longo de la menuo de lastatempaj dosieroj:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1245
+msgid "'0' disables and wipes recent history"
+msgstr "'0' malŝaltas kaj viŝas la lastatempan historion"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1260
+msgid "Search history size:"
+msgstr "Longo de la serĉhistorio:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1295
+msgid "<b>History</b>"
+msgstr "<b>Historio</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1341
+msgid "File monitoring"
+msgstr "Gvatado de dosieroj"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1351
+msgid "Automatic reloading"
+msgstr "Aŭtomata reŝargado"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1378
+msgid "Default encoding:"
+msgstr "Defaŭlta kodoprezento:"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1417
+msgid "<b>Miscellaneous</b>"
+msgstr "<b>Diversaĵoj</b>"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1436
+msgid "File"
+msgstr "Dosiero"
+
+#: mousepad/resources/ui/mousepad-prefs-dialog.ui:1463
+msgid "Plugins"
+msgstr "Kromprogramoj"
+
+#: plugins/gspell-plugin/mousepad-plugin-gspell.c:46
+msgid "Spell Checking"
+msgstr "Literumada kontrolo"
+
+#: plugins/gspell-plugin/mousepad-plugin-gspell.c:47
+msgid ""
+"The default language for new documents is set here. It can then be changed "
+"per document via the context menu, where there are also spelling correction "
+"suggestions for underlined words."
+msgstr "La defaŭlta lingvo de novaj dokumentoj estas agordata ĉi tie. Poste eblas ŝanĝi ĝin por ĉiu dokumento per la kunteksta menuo, kie ankaŭ aperas korektaj proponoj por substrekitaj vortoj."
+
+#. combo box label
+#: plugins/gspell-plugin/gspell-plugin.c:164
+msgid "Default language:"
+msgstr "Defaŭlta lingvo:"
+
+#: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:46
+msgid "Shortcuts Editor"
+msgstr "Fulmoklava redaktilo"
+
+#: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:47
+msgid ""
+"The shortcuts editor is available here as a popover or as a dialog below the"
+" preferences in the menu bar."
+msgstr "La redaktilo de fulmoklavoj disponeblas ĉi tie kiel ŝprucfenestro aŭ kiel dialogo sub la agordoj en la menubreto."
+
+#: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:49
+msgid "Application"
+msgstr "Aplikaĵo"
+
+#. pack frames
+#: plugins/shortcuts-plugin/shortcuts-plugin.c:258
+msgid "Menubar"
+msgstr "Menubreto"
+
+#: plugins/shortcuts-plugin/shortcuts-plugin.c:259
+msgid "Preferences Dialog"
+msgstr "Agorda dialogo"
+
+#: plugins/shortcuts-plugin/shortcuts-plugin.c:260
+msgid "Miscellaneous"
+msgstr "Diversaĵoj"
+
+#: plugins/shortcuts-plugin/shortcuts-plugin.c:591
+msgid "Mousepad Shortcuts"
+msgstr "Fulmoklavoj de Mousepad"
+
+#. add the shortcuts menu entry
+#: plugins/shortcuts-plugin/shortcuts-plugin.c:640
+msgid "Shortcuts..."
+msgstr "Fulmoklavoj..."
+
+#: plugins/shortcuts-plugin/shortcuts-plugin.c:644
+msgid "Show the shortcuts dialog"
+msgstr "Montri la dialogon de fulmoklavoj"
+
+#: org.xfce.mousepad.desktop.in:4 org.xfce.mousepad.appdata.xml.in:7
+msgid "Mousepad"
+msgstr "Mousepad"
+
+#: org.xfce.mousepad.desktop.in:5
+msgid "Simple Text Editor"
+msgstr "Simpla tekstredaktilo"
+
+#: org.xfce.mousepad.desktop.in:6
+msgid "Text Editor"
+msgstr "Tekstredaktilo"
+
+#: org.xfce.mousepad.desktop.in:15
+msgid "Edit;Text;Simple;XFCE;Lightweight;Fast;"
+msgstr "Redakti;Teksto;Simpla;XFCE;Malpeza;Rapida;"
+
+#: org.xfce.mousepad-settings.desktop.in:4
+msgid "Text Editor Settings"
+msgstr "Agordoj de tekstredaktilo"
+
+#: org.xfce.mousepad-settings.desktop.in:5
+msgid "Configure the Mousepad text editor"
+msgstr "Agordi la tekstredaktilon Mousepad"
+
+#: org.xfce.mousepad-settings.desktop.in:11
+msgid "Text;Editor;Mousepad;Preferences;Settings;Configure;"
+msgstr "Teksto;Redaktilo;Mousepad;Preferoj;Agordoj;Agordi;"
+
+#: org.xfce.mousepad.appdata.xml.in:11
+msgid ""
+"Mousepad aims to be an easy-to-use and fast editor. Our target is an editor "
+"for quickly editing text files, not a development environment or an editor "
+"with a huge bunch of plugins."
+msgstr "Mousepad celas esti facile uzebla kaj rapida redaktilo. Nia celo estas redaktilo por rapide redakti tekstodosierojn, ne programada medio aŭ redaktilo kun amaso da kromprogramoj."
+
+#: org.xfce.mousepad.appdata.xml.in:15
+msgid ""
+"On the other hand we try to use the latest GTK features available, which "
+"means that if GTK adds something new in a major release that is useful for "
+"the editor, we will likely bump the GTK dependency and integrate this new "
+"feature in Mousepad."
+msgstr "Aliflanke ni provas uzi la plej novajn disponeblajn funkciojn de GTK; tio signifas, ke se GTK en ĉefa eldono aldonas ion novan, kio utilas por la redaktilo, ni verŝajne altigos la dependecon de GTK kaj integros la novan funkcion en Mousepad."
+
+#: org.xfce.mousepad.appdata.xml.in:36
+msgid "The Mousepad developers"
+msgstr "La programistoj de Mousepad"
+
+#. SECURITY:
+#. - A normal active user can run mousepad without elevated rights. They
+#. may wish to modify a file they normally do not have read/write access
+#. to. This isn't a good idea, but is common on single user systems.
+#: org.xfce.mousepad.policy.in.in:24
+msgid "Run Mousepad as root"
+msgstr "Ruli Mousepad kiel ĉefuzanto (root)"
+
+#: org.xfce.mousepad.policy.in.in:25
+msgid "Authentication is required to run Mousepad as root."
+msgstr "Aŭtentokontrolo estas postulata por ruli Mousepad kiel ĉefuzanto (root)."
