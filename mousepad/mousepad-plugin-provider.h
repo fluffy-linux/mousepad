@@ -19,6 +19,8 @@
 
 #include <gtk/gtk.h>
 
+#include <glob.h>
+
 G_BEGIN_DECLS
 
 #define MOUSEPAD_TYPE_PLUGIN_PROVIDER (mousepad_plugin_provider_get_type ())
@@ -42,6 +44,10 @@ typedef struct _MousepadPluginData
 
 MousepadPluginProvider *
 mousepad_plugin_provider_new (const gchar *name);
+
+gboolean
+mousepad_plugin_provider_find (const gchar *name,
+                               glob_t *files);
 
 void
 mousepad_plugin_provider_get_types (MousepadPluginProvider *plugin,

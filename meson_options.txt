@@ -39,3 +39,10 @@ option(
   value: 'disabled',
   description: 'Integration testing support (for developers)',
 )
+
+option(
+  'plugin-path',
+  type: 'string',
+  value: '',
+  description: 'Where plugins are looked for, a `*\' in it standing for any name (default: where they are installed)',
+)

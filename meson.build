@@ -11,6 +11,10 @@ project_namespace = 'apps'
 pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
 copyright_year = '2026'
 mousepad_plugin_directory = get_option('prefix') / get_option('libdir') / 'mousepad' / 'plugins'
+mousepad_plugin_path = get_option('plugin-path')
+if mousepad_plugin_path == ''
+  mousepad_plugin_path = mousepad_plugin_directory
+endif
 
 cc = meson.get_compiler('c')
 pkgconfig = import('pkgconfig')

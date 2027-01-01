@@ -59,7 +59,7 @@ libmousepad_sources += gnome.compile_resources(
 c_args = [
   '-DG_LOG_DOMAIN="@0@"'.format('Mousepad'),
   '-DMOUSEPAD_GSETTINGS_SCHEMA_DIR="@0@"'.format(gio_schemasdir),
-  '-DMOUSEPAD_PLUGIN_DIRECTORY="@0@"'.format(mousepad_plugin_directory),
+  '-DMOUSEPAD_PLUGIN_PATH="@0@"'.format(mousepad_plugin_path),
 ]
 if get_option('keyfile-settings')
   c_args += '-DMOUSEPAD_SETTINGS_KEYFILE_BACKEND=1'

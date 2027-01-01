@@ -104,16 +104,49 @@ mousepad_plugin_provider_finalize (GObject *object)
 
 
 
+/* The plugin directories or, with a file's name, that file in each of them.  The
+ * plugin path is a search list of Fluffy's glibc: a directory can have `*' for a
+ * component, and is that of every package then. */
+gboolean
+mousepad_plugin_provider_find (const gchar *name,
+                               glob_t *files)
+{
+  const gchar *plugin_path;
+  gchar *list;
+  gint status;
+
+  plugin_path = g_getenv ("MOUSEPAD_PLUGIN_PATH");
+  if (plugin_path == NULL)
+    plugin_path = MOUSEPAD_PLUGIN_PATH;
+
+  if (name == NULL)
+    list = g_strdup (plugin_path);
+  else
+    list = g_strconcat ("{", plugin_path, "}/", name, NULL);
+
+  status = glob (list, GLOB_PATHS, NULL, files);
+  g_free (list);
+
+  return status == 0;
+}
+
+
+
 static gboolean
 mousepad_plugin_provider_load (GTypeModule *type_module)
 {
   MousepadPluginProvider *provider = MOUSEPAD_PLUGIN_PROVIDER (type_module);
-  gchar *path;
+  glob_t files;
+  gchar *name;
 
   /* load the module */
-  path = g_module_build_path (MOUSEPAD_PLUGIN_DIRECTORY, type_module->name);
-  provider->module = g_module_open (path, G_MODULE_BIND_LAZY | G_MODULE_BIND_LOCAL);
-  g_free (path);
+  name = g_strconcat ("lib", type_module->name, "." G_MODULE_SUFFIX, NULL);
+  if (mousepad_plugin_provider_find (name, &files))
+    {
+      provider->module = g_module_open (files.gl_pathv[0], G_MODULE_BIND_LAZY | G_MODULE_BIND_LOCAL);
+      globfree (&files);
+    }
+  g_free (name);
 
   /* check if the load operation was successful */
   if (G_LIKELY (provider->module != NULL))

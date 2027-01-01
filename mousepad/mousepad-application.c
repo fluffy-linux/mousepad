@@ -782,7 +782,8 @@ mousepad_application_sort_plugins (gconstpointer a,
 
 
 static void
-mousepad_application_load_plugins (MousepadApplication *application)
+mousepad_application_load_plugins_in (MousepadApplication *application,
+                                      const gchar *dirname)
 {
   MousepadPluginProvider *provider;
   GSimpleAction *action;
@@ -793,19 +794,11 @@ mousepad_application_load_plugins (MousepadApplication *application)
   gchar **strs;
   gsize n_strs;
 
-  if (!g_module_supported ())
+  dir = g_dir_open (dirname, 0, &error);
+  if (dir == NULL)
     {
-      g_warning ("Dynamic type loading is not supported on this system");
-      return;
-    }
-  else if ((dir = g_dir_open (MOUSEPAD_PLUGIN_DIRECTORY, 0, &error)) == NULL)
-    {
-      /* the plugin directory may not exist (compilation without plugin) */
-      if (g_error_matches (error, G_FILE_ERROR, G_FILE_ERROR_NOENT))
-        g_message ("Plugin directory '%s' not found", MOUSEPAD_PLUGIN_DIRECTORY);
-      else
-        g_warning ("Failed to open plugin directory '%s': %s",
-                   MOUSEPAD_PLUGIN_DIRECTORY, error->message);
+      g_warning ("Failed to open plugin directory '%s': %s", dirname, error->message);
+      g_error_free (error);
 
       return;
     }
@@ -876,6 +869,28 @@ mousepad_application_load_plugins (MousepadApplication *application)
 
   /* ends scan */
   g_dir_close (dir);
+}
+
+
+
+static void
+mousepad_application_load_plugins (MousepadApplication *application)
+{
+  glob_t dirs;
+
+  if (!g_module_supported ())
+    {
+      g_warning ("Dynamic type loading is not supported on this system");
+      return;
+    }
+
+  /* there may be no plugin */
+  if (!mousepad_plugin_provider_find (NULL, &dirs))
+    return;
+
+  for (gsize i = 0; i < dirs.gl_pathc; i++)
+    mousepad_application_load_plugins_in (application, dirs.gl_pathv[i]);
+  globfree (&dirs);
 
   /* sort the list */
   application->providers = g_list_sort (application->providers,
